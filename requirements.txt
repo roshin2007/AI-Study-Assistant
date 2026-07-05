@@ -1,0 +1,9 @@
+streamlit
+langchain
+langchain-community
+langchain-core
+langchain-ollama
+pypdf
+duckduckgo-search
+wikipedia
+youtube-search
